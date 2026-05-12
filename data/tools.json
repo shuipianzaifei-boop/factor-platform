@@ -1,0 +1,162 @@
+{
+  "tools": [
+    {
+      "id": "zhongdeng-001",
+      "name": "中登查询",
+      "slug": "zhongdeng",
+      "category": "query",
+      "categoryName": "查询工具",
+      "categoryIcon": "🔍",
+      "description": "企业应收账款转让登记信息查询",
+      "icon": "Building2",
+      "status": "active",
+      "mode": "embedded",
+      "entry": "/tools-registry/zhongdeng/index.html",
+      "tags": ["中登", "登记", "应收账款", "转让"],
+      "meta": {
+        "provider": "中国人民银行征信中心",
+        "dataSource": "动产融资统一登记公示系统"
+      }
+    },
+    {
+      "id": "interest-calc-001",
+      "name": "利息计算器",
+      "slug": "interest-calculator",
+      "category": "calculator",
+      "categoryName": "计算工具",
+      "categoryIcon": "📊",
+      "description": "保理业务利息、逾期利息计算",
+      "icon": "Calculator",
+      "status": "active",
+      "mode": "standalone",
+      "entry": null,
+      "tags": ["利息", "计算", "逾期"]
+    },
+    {
+      "id": "discount-calc-001",
+      "name": "贴现计算器",
+      "slug": "discount-calculator",
+      "category": "calculator",
+      "categoryName": "计算工具",
+      "categoryIcon": "📊",
+      "description": "票据贴现利息及实付金额计算",
+      "icon": "Receipt",
+      "status": "active",
+      "mode": "standalone"
+    },
+    {
+      "id": "factoring-rate-001",
+      "name": "保理费率计算",
+      "slug": "factoring-rate",
+      "category": "calculator",
+      "categoryName": "计算工具",
+      "categoryIcon": "📊",
+      "description": "综合费率拆解与年化成本计算",
+      "icon": "Calculator",
+      "status": "active",
+      "mode": "standalone",
+      "tags": ["费率", "年化", "成本", "综合"]
+    },
+    {
+      "id": "contract-001",
+      "name": "合同模板",
+      "slug": "contract-template",
+      "category": "document",
+      "categoryName": "文档工具",
+      "categoryIcon": "📝",
+      "description": "保理合同标准模板下载",
+      "icon": "FileText",
+      "status": "active",
+      "mode": "standalone",
+      "tags": ["合同", "模板", "下载", "Word"]
+    },
+    {
+      "id": "notice-001",
+      "name": "转让通知书",
+      "slug": "transfer-notice",
+      "category": "document",
+      "categoryName": "文档工具",
+      "categoryIcon": "📝",
+      "description": "应收账款转让通知书生成",
+      "icon": "Send",
+      "status": "coming",
+      "mode": "standalone"
+    },
+    {
+      "id": "glossary-001",
+      "name": "保理术语词典",
+      "slug": "glossary",
+      "category": "document",
+      "categoryName": "文档工具",
+      "categoryIcon": "📝",
+      "description": "保理行业专业术语速查词典",
+      "icon": "BookOpen",
+      "status": "active",
+      "mode": "standalone",
+      "tags": ["术语", "词典", "入门"]
+    },
+    {
+      "id": "compliance-001",
+      "name": "合规自查清单",
+      "slug": "compliance-checklist",
+      "category": "compliance",
+      "categoryName": "合规工具",
+      "categoryIcon": "✅",
+      "description": "保理业务合规性自查清单",
+      "icon": "ClipboardCheck",
+      "status": "active",
+      "mode": "standalone",
+      "tags": ["合规", "自查", "清单"]
+    },
+    {
+      "id": "company-search-001",
+      "name": "企业信用查询",
+      "slug": "company-search",
+      "category": "query",
+      "categoryName": "查询工具",
+      "categoryIcon": "🔍",
+      "description": "企业工商信息、信用报告查询",
+      "icon": "Search",
+      "status": "coming",
+      "mode": "embedded"
+    },
+    {
+      "id": "risk-alert-001",
+      "name": "风险预警",
+      "slug": "risk-alert",
+      "category": "compliance",
+      "categoryName": "合规工具",
+      "categoryIcon": "✅",
+      "description": "企业风险信号监测与预警",
+      "icon": "AlertTriangle",
+      "status": "coming",
+      "mode": "standalone"
+    }
+  ],
+  "categories": [
+    {
+      "id": "query",
+      "name": "查询工具",
+      "icon": "🔍",
+      "description": "快速查询企业及交易信息"
+    },
+    {
+      "id": "calculator",
+      "name": "计算工具",
+      "icon": "📊",
+      "description": "业务相关计算器"
+    },
+    {
+      "id": "document",
+      "name": "文档工具",
+      "icon": "📝",
+      "description": "文档模板与生成"
+    },
+    {
+      "id": "compliance",
+      "name": "合规工具",
+      "icon": "✅",
+      "description": "合规检查与预警"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>中登查询 - 企业应收账款转让登记信息查询</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="tool-container">
+    <!-- 查询区域 -->
+    <div class="search-section">
+      <div class="input-wrapper">
+        <input 
+          type="text" 
+          id="companyName" 
+          placeholder="请输入企业名称，如：深圳前海xxx保理有限公司"
+          class="search-input"
+        />
+        <button id="searchBtn" class="search-btn">
+          <span id="btnText">查询</span>
+          <span id="spinner" class="spinner hidden"></span>
+        </button>
+      </div>
+      <p class="hint-text">💡 提示：请输入完整的企业名称，查询结果仅供参考</p>
+    </div>
+
+    <!-- 结果区域 -->
+    <div id="resultSection" class="result-section hidden">
+      <div class="result-header">
+        <span id="resultCount" class="result-count"></span>
+      </div>
+      <div class="table-container">
+        <table class="result-table">
+          <thead>
+            <tr>
+              <th>企业名称</th>
+              <th>登记日期</th>
+              <th>登记类型</th>
+              <th>登记编号</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="resultBody">
+          </tbody>
+        </table>
+      </div>
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-icon">🔍</div>
+        <p>未找到相关登记信息</p>
+      </div>
+    </div>
+
+    <!-- 详情弹窗 -->
+    <div id="detailModal" class="modal hidden">
+      <div class="modal-overlay" onclick="closeModal()"></div>
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3>登记详情</h3>
+          <button class="close-btn" onclick="closeModal()">×</button>
+        </div>
+        <div class="modal-body" id="modalBody">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
